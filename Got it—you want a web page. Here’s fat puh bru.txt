@@ -1,0 +1,137 @@
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top 10 Movies</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      color: #f5f5f5;
+      background: #141414;
+      font-family: Arial, sans-serif
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      color: #f5c518;
+      text-align: center;
+    }
+
+    .intro {
+      margin-bottom: 32px;
+      color: #bbb;
+      text-align: center;
+    }
+
+    .movie-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 24px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .movie-card {
+      overflow: hidden;
+      background: #242424;
+      border-radius: 10px;
+      transition: transform 0.2s ease;
+    }
+
+    .movie-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .movie-card img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      background: #333;
+    }
+
+    .movie-info {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 16px;
+    }
+
+    .rank {
+      color: #f5c518;
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 1rem;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Top 10 Movies</h1>
+    <p class="intro">A list of widely acclaimed films</p>
+
+    <ol class="movie-list">
+      <li class="movie-card">
+        <img src="images/shawshank.jpg" alt="The Shawshank Redemption poster" loading="lazy">
+        <div class="movie-info"><span class="rank">01</span><h2>The Shawshank Redemption</h2></div>
+      </li>
+      <li class="movie-card">
+        <img src="images/godfather.jpg" alt="The Godfather poster" loading="lazy">
+        <div class="movie-info"><span class="rank">02</span><h2>The Godfather</h2></div>
+      </li>
+      <li class="movie-card">
+        <img src="images/dark-knight.jpg" alt="The Dark Knight poster" loading="lazy">
+        <div class="movie-info"><span class="rank">03</span><h2>The Dark Knight</h2></div>
+      </li>
+      <li class="movie-card">
+        <img src="images/godfather-part-two.jpg" alt="The Godfather Part II poster" loading="lazy">
+        <div class="movie-info"><span class="rank">04</span><h2>The Godfather Part II</h2></div>
+      </li>
+      <li class="movie-card">
+        <img src="images/12-angry-men.jpg" alt="12 Angry Men poster" loading="lazy">
+        <div class="movie-info"><span class="rank">05</span><h2>12 Angry Men</h2></div>
+      </li>
+      <li class="movie-card">
+        <img src="images/schindlers-list.jpg" alt="Schindler's List poster" loading="lazy">
+        <div class="movie-info"><span class="rank">06</span><h2>Schindler's List</h2></div>
+      </li>
+      <li class="movie-card">
+        <img src="images/return-of-the-king.jpg" alt="The Lord of the Rings: The Return of the King poster" loading="lazy">
+        <div class="movie-info"><span class="rank">07</span><h2>The Lord of the Rings: The Return of the King</h2></div>
+      </li>
+      <li class="movie-card">
+        <img src="images/pulp-fiction.jpg" alt="Pulp Fiction poster" loading="lazy">
+        <div class="movie-info"><span class="rank">08</span><h2>Pulp Fiction</h2></div>
+      </li>
+      <li class="movie-card">
+        <img src="images/good-bad-ugly.jpg" alt="The Good, the Bad and the Ugly poster" loading="lazy">
+        <div class="movie-info"><span class="rank">09</span><h2>The Good, the Bad and the Ugly</h2></div>
+      </li>
+      <li class="movie-card">
+        <img src="images/forrest-gump.jpg" alt="Forrest Gump poster" loading="lazy">
+        <div class="movie-info"><span class="rank">10</span><h2>Forrest Gump</h2></div>
+      </li>
+    </ol>
+  </main>
+</body>
+</html>
+```
+
+The `images/...jpg` paths are where the poster files go. Use images you have permission to use.
